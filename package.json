@@ -1,0 +1,11 @@
+{
+  "name": "pi-ext-op",
+  "version": "1.0.0",
+  "private": true,
+  "pi": {
+    "extensions": ["index.ts"]
+  },
+  "dependencies": {
+    "@1password/sdk": "^0.4.0"
+  }
+}
